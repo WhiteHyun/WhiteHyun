@@ -1,40 +1,28 @@
-# Hey there! I'm Seung-Hyun Hong (WhiteHyun) 👋
+# Seung-Hyun Hong (WhiteHyun)
 
-  ## iOS Developer
+iOS developer at PaytaLab, working on Passorder, an F&B ordering app.
+Portfolio & resume: [whitehyun.com](https://whitehyun.com) · whi7ehyun@gmail.com
 
-  📧 whi7ehyun@gmail.com | 🌐 [Blog & Portfolio](https://whitehyun.notion.site/)
+## Recent work at Passorder (Dec 2024 –)
 
-  ## 💼 Experience
+- [Auth session gate](https://whitehyun.com/experience/passorder/auth-session/): weekly iOS authorization failures 492 → 42
+- [Release pipeline](https://whitehyun.com/experience/passorder/release-pipeline/): one main merge ships Dev, Staging and Pre-Production builds
+- [Card OCR module](https://whitehyun.com/experience/passorder/card-ocr/): SwiftUI + Vision feature dropped into a UIKit payment flow at 3 entry points
 
-  ### PaytaLab (패스오더)
-  *iOS Developer | Dec 2024 - Present*
+## Projects
 
-  ## 🛠 Tech Stack
+| Project | What it is |
+|---|---|
+| [Lens](https://lens.whitehyun.com) | macOS HTTP/HTTPS debugging proxy built to work with AI coding agents |
+| [WeTri](https://github.com/boostcampwm2023/iOS08-WeTri) | Real-time running, swimming and cycling races with random matching |
+| [Pyeonhaeng](https://github.com/PyeonHaeng/PyeonHaeng-iOS) | Convenience store deals in one place |
+| [Flip Clock](https://apps.apple.com/app/id1633579148) | Turns an old iPhone or iPad into a flip desk clock |
 
-  - **Languages**: Swift
-  - **UI**: UIKit, SwiftUI
-  - **Reactive**: RxSwift, ReactorKit
-  - **Architecture**: Clean Architecture, MVVM
-  - **Infra**: Tuist, GitHub Actions, CI/CD
+## Stack
 
-  ## 🔭 Projects
+Swift · SwiftUI · UIKit · TCA · Swift Concurrency · Tuist · Fastlane · GitHub Actions
 
-  | Project | Description | Tech |
-  |---------|-------------|------|
-  | [WeTri](https://github.com/boostcampwm2023/iOS08-WeTri) | Real-time exercise competition platform | HealthKit, WebSocket, Tuist |
-  | [PLUB](https://github.com/WhiteHyun/PLUB-iOS) | Hobby & community platform | RxSwift, OAuth, MVVM |
-  | [Pyeonhaeng](https://github.com/PyeonHaeng/PyeonHaeng-iOS) | Convenience store discount finder | SwiftUI, ReactorKit |
-  | [Flip Clock](https://apps.apple.com/app/flip-clock-탁상시계/id1633579148) | Flip desk clock app (App Store) | UIKit |
-
-  ## 🏆 Awards
-
-  - **Gold Award** - 2021 Graduation Project (2nd/53 teams) - IoT Smart Locker
-  - **Silver Award** - INU Code Festival 2021 (4th/59 participants)
-
-  ## 📚 Education
-
-  - **Naver Boostcamp Web/Mobile 8th** (Jul 2023 - Dec 2023)
-  - **Incheon National University**, B.S. in Computer Engineering (2016 - 2022)
+<!-- keep the existing 3D contribution chart <picture> block here -->
 
   <p align="center">
     <picture>
